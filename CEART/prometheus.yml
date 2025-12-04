@@ -1,0 +1,8 @@
+global:
+  scrape_interval: 10s # Cada cuánto tiempo leerá las métricas
+
+scrape_configs:
+  - job_name: 'backend_service'
+    metrics_path: '/metrics' # La ruta donde tu backend expone los datos
+    static_configs:
+      - targets: ['backend:3000'] # 'backend' es el nombre del servicio en el docker-compose

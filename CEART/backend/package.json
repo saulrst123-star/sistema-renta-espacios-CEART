@@ -1,0 +1,14 @@
+{
+    "name" : "api-node-ceart",
+    "version" : "1.0.0",
+    "main" : "app.js",
+    "scripts" : {
+      "start" : "node app.js"
+    },
+    "dependencies" : {
+        "express" : "^4.10.3",
+        "pg" : "^8.11.3",
+        "cors" : "^2.8.5",
+        "prom-client": "^15.1.0"
+    }
+}
